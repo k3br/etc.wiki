@@ -50,7 +50,7 @@ find . -name '*.md' -exec sh -c 'pandoc $0 -f markdown -t docx -o $0.docx' {} \;
 ```
 Now you have all the docx files generated for each .md file. 
 
-#Create directory structure for new word files
+# Create directory structure for new word files
 ```bash
 jan@THINK-JAN:~/GIT/repo.wiki$ mkdir ../word_files
 jan@THINK-JAN:~/GIT/repo.wiki$ cd ..
@@ -61,5 +61,5 @@ jan@THINK-JAN:~/GIT/word_files$ cd ../repo.wiki/
 jan@THINK-JAN:~/GIT/repo.wiki$ find -name "*.docx" -delete
 ```
 
-#Known issues
+# Known issues
 Hyperlinks referencing other files are not correct (they should end with `.md.docx` but are not)
